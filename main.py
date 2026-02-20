@@ -1,6 +1,6 @@
 import mysql.connector
 from mysql.connector import Error
-# aldwaldawdawdowa
+# testestes
 
 def conectar():
     try:
